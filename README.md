@@ -2,14 +2,10 @@
 
 The FlashFits **merchant mobile app**. Expo SDK 54, expo-router, NativeWind, TypeScript.
 
-> ## ⚠ Retirement candidate
+> ## ⚠ Retired (2026-12-09)
 >
-> Every screen here also exists in [`MerchantModule`](../MerchantModule), which additionally has bulk
-> product upload, courier orders, brand management, a four-screen warehouse module and product matching.
->
-> **Build new merchant features in `MerchantModule`, not here.** Appropriate changes in this repo: bug fixes
-> for merchants on the shipped build, and the parity gaps listed in
-> [../FF_api_web/docs/reports/merchant-consolidation.md](../FF_api_web/docs/reports/merchant-consolidation.md).
+> Replaced by [`MerchantModule`](../MerchantModule) as an installable PWA. This repo is history only: no new
+> features, dependency updates or parity work. See [AGENTS.md](AGENTS.md).
 
 ## Setup
 
